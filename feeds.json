@@ -1,0 +1,26 @@
+[
+  {
+    "lane": "Wire (Reuters/AP via Google News)",
+    "query": "(site:reuters.com OR site:apnews.com) (Israel OR Gaza OR \"West Bank\" OR Palestine OR Lebanon OR Iran OR Syria OR Yemen)"
+  },
+  {
+    "lane": "Israel (Haaretz via Google News)",
+    "query": "site:haaretz.com (Israel OR Gaza OR \"West Bank\" OR Palestine)"
+  },
+  {
+    "lane": "Ground reporting (+972 via Google News)",
+    "query": "site:972mag.com (Israel OR Gaza OR \"West Bank\" OR Palestine)"
+  },
+  {
+    "lane": "Regional context (Al-Monitor via Google News)",
+    "query": "site:al-monitor.com (Israel OR Gaza OR \"West Bank\" OR Palestine OR Lebanon OR Iran OR Syria OR Yemen)"
+  },
+  {
+    "lane": "Humanitarian updates (UN OCHA oPt via Google News)",
+    "query": "site:ochaopt.org (Gaza OR \"West Bank\" OR Palestine OR Israel)"
+  },
+  {
+    "lane": "Humanitarian updates (ICRC via Google News)",
+    "query": "site:icrc.org (Israel OR Gaza OR \"West Bank\" OR Palestine)"
+  }
+]
